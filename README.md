@@ -16,7 +16,7 @@ https://github.com/user-attachments/assets/5cd39458-b7ee-4feb-86f9-a2c51f0fbcd6
 - **Review queue** prioritizes red Review alerts, then amber Early warnings. The Incomplete filter shows everyone missing a reading for the selected date, including patients with an alert.
 - **Patient details** show recorded and missing vitals and why the assessment was made. The trend chart marks the exact dates of alerts. Select a flagged date to open that day's assessment. Blank measurements leave a gap in the line.
 - **Check patient readings** accepts a synthetic ID and dated measurements, then gives one assessment for the latest date. Use **Load example** to try a four-day oxygen decline. The browser processes the readings locally.
-- **Technical dashboard** compares held-out test and validation metrics across all five approaches. Its prediction table covers every synthetic patient and date, with the training split, injected episode label, raw model scores, and alert decisions. Scores use each detector's own threshold. [Open the technical dashboard](https://avish006.github.io/TheCarePal-AI-02/#technical)
+- **Technical dashboard** compares held-out test and validation metrics across all five approaches. Its prediction table covers every synthetic patient and date, with the training split, injected episode label, raw model scores, and alert decisions. It scores use each detector's own threshold. [Open the technical dashboard](https://avish006.github.io/TheCarePal-AI-02/#technical)
 
 ## How the nurse assessment is made
 
